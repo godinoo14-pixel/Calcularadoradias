@@ -1,6 +1,6 @@
 # CalculadoraDías
 
-> Calcula días hábiles y naturales entre fechas, plazos, tu edad exacta y cuándo te jubilas. Con el calendario laboral 2027 oficial del BOE. Gratis y al momento.
+> Calculadora de días gratis: cuenta los días entre dos fechas (naturales o hábiles), suma días a una fecha, calcula plazos, días cotizados y cuántos días faltan. Con el calendario laboral 2027 del BOE.
 
 Calculadoras gratuitas en español para España, sin registro. Cada página explica la fórmula, incluye un ejemplo y cita la fuente oficial cuando la hay. Web: https://calculadoradias.es/
 
@@ -10,6 +10,7 @@ Calculadoras gratuitas en español para España, sin registro. Cada página expl
 - [Puentes 2027: qué días pedir para tener más vacaciones](https://calculadoradias.es/puentes-2027.html): Puentes 2027 en tu comunidad y planificador de vacaciones: dinos cuántos días tienes y te decimos qué fechas pedir para encadenar el máximo de días libres. Festivos oficiales del BOE.
 - [¿Cuántas horas se trabajan en 2027? Días laborables por comunidad](https://calculadoradias.es/horas-trabajo-2027.html): Calcula cuántos días laborables tiene 2027 en tu comunidad y cuántas horas trabajarás en el año y en cada mes según tu jornada semanal, tus festivos locales y tus vacaciones. Festivos oficiales del BOE.
 - [Calendario de turnos 2027: cuadrante 4x4, 5x2, 6x3 o rotativo](https://calculadoradias.es/calendario-turnos.html): Crea gratis tu calendario de turnos de 2027: 4x4, 5x2, 6x3, 2x2, 24x48 o rotativo de mañana, tarde y noche. Ve qué días trabajas, festivos y fines de semana que te tocan y las horas del año.
+- [Calcular días cotizados: años, meses y días de tus contratos](https://calculadoradias.es/calcular-dias-cotizados.html): Calcula cuántos días has cotizado sumando tus contratos (sin contar dos veces los que se solapan), en años, meses y días como la vida laboral, y cuántos tienes en los últimos 6 años para el paro y para jubilarte.
 - [Plazo de devolución de compras online y garantía: calculadora](https://calculadoradias.es/plazo-devolucion-garantia.html): Plazo de devolución y garantía de tu compra: pon la fecha en que la recibiste y te decimos hasta qué día puedes devolverla (14 días online) y cuándo vence la garantía de 3 años.
 - [Calculadora de plazos procesales: días hábiles judiciales con agosto y Navidad](https://calculadoradias.es/plazos-procesales.html): Calcula cuándo vence un plazo judicial en días hábiles: sin sábados, domingos, festivos, agosto ni del 24 de diciembre al 6 de enero. Con el día de gracia hasta las 15:00 y el detalle de cada día descontado.
 - [Edad de mi perro en años humanos (y de mi gato): calculadora](https://calculadoradias.es/edad-perro-gato.html): Calcula la edad de tu perro o tu gato en años humanos según su tamaño, con su fecha de nacimiento: equivalencia por la tabla veterinaria y por la fórmula científica, etapa de vida y días hasta su cumpleaños.
