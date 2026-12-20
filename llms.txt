@@ -38,6 +38,7 @@ Calculadoras gratuitas en español para España, sin registro. Cada página expl
 - [¿Qué día cae? Día de la semana de cualquier fecha](https://calculadoradias.es/que-dia-de-la-semana.html): Mira al momento qué día de la semana cae el sábado que viene, el 25 o el 31 de diciembre o cualquier fecha. Nochebuena 2026 es jueves y Reyes 2027, miércoles.
 - [Cómo contar plazos: días hábiles, naturales y meses (con ejemplos)](https://calculadoradias.es/guia-contar-plazos.html): Guía práctica para contar plazos sin equivocarte: cuándo empiezan, qué días no cuentan, plazos en meses, devoluciones, garantías y trámites, con ejemplos.
 - [Vacaciones 2027: cómo sacar más días libres con los puentes](https://calculadoradias.es/guia-vacaciones-puentes-2027.html): Guía para planificar tus vacaciones de 2027 con los festivos nacionales: los puentes que más rinden, cuántos días pedir y cuántos libres consigues.
+- [Finiquito e indemnización: qué te corresponde al dejar un trabajo](https://calculadoradias.es/guia-finiquito-indemnizacion.html): Guía para saber qué cobras al terminar un contrato: finiquito, indemnización por despido o fin de contrato, con ejemplos en euros y los plazos para reclamar.
 
 ## Sobre el sitio
 
